@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Element Insight Overlay",
+  "version": "1.2",
+  "description": "Inspect webpage elements visually with a live overlay panel.",
+  "permissions": ["scripting", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": "icons/icon48.png",
+    "default_title": "Open Element Insight Overlay"
+  }
+}
